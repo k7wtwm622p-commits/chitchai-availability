@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "visitorType": "repeat",
-  "status": "ok",
+  "status": "error",
   "refreshIntervalMinutes": 10,
-  "generatedAt": "2026-11-30T17:30:49.459Z",
+  "generatedAt": "2026-12-01T07:59:12.397Z",
   "staff": [
     {
       "id": "any",
