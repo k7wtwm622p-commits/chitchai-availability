@@ -20,16 +20,16 @@ async function selectStaffAndCourse(page, staff, course){
   await page.goto(config.entryUrl,{waitUntil:'domcontentloaded',timeout:35000});
   await guard(page);
   await page.getByRole('button',{name:'ある',exact:true}).click({timeout:30000});
-  await page.locator('.staffPlate:visible .staffName').first().waitFor({timeout:25000});
+  await page.locator('.staff-plate.for-free:visible .staff-name').waitFor({timeout:25000});
   await guard(page);
   if(staff.id==='any'){
-    await page.locator('.rankSelectReserveButtonContainer .reserveButton:visible').click();
+    await page.locator('.staff-plate.for-free:visible .select-button').click();
     await page.getByRole('button',{name:'はい',exact:true}).click();
   }else{
-    const name=page.locator('.staffName').filter({hasText:new RegExp('^\\s*'+staff.name+'\\s*$')});
-    const card=page.locator('.staffPlate:visible').filter({has:name});
+    const name=page.locator('.staff-name').filter({hasText:new RegExp('^\\s*'+staff.name+'\\s*$')});
+    const card=page.locator('.staff-plate.for-staff:visible').filter({has:name});
     if(await card.count()!==1)throw new Error('STAFF_NOT_FOUND');
-    await card.getByRole('button').first().click();
+    await card.locator('.select-button').click();
   }
   await page.locator('.menu-plate:visible .menu-name').first().waitFor({timeout:25000});
   const menu=page.locator('#'+course.menuId+':visible');
