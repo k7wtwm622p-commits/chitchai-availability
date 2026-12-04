@@ -44,14 +44,11 @@ async function selectStaffAndCourse(page, staff, course){
   if(label!=='タイ古式マッサージ'+course.duration+'分'||required!=='所要時間'+course.requiredMinutes+'分')throw new Error('MENU_CHANGED');
   await menu.locator('.menu-base').click();
   await page.getByRole('button',{name:'次へ',exact:true}).filter({visible:true}).first().click();
-  // Coming Soon may show an optional-services-only stage before the date calendar.
-  // Wait for either the calendar or the selected basic menu to leave the visible DOM.
-  await page.waitForFunction(({id})=>{
-    const calendar=document.querySelector('.clndr-grid');
-    const basic=document.getElementById(id);
-    return !!calendar?.getClientRects().length || !basic?.getClientRects().length;
-  },{id:course.menuId},{timeout:25000});
-  if(!await page.locator('.clndr-grid:visible').count()){
+  // The menu can disappear briefly before the calendar loads, so wait for the
+  // calendar itself before checking for an optional-services-only stage.
+  try{
+    await page.locator('.clndr-grid:visible').waitFor({timeout:15000});
+  }catch{
     await guard(page);
     const optionNotice=page.getByText('オプションメニューをご希望の場合は下記から選択してください。',{exact:true});
     if(!await optionNotice.isVisible())throw new Error('UNEXPECTED_MENU_STAGE');
