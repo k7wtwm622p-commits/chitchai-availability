@@ -25,6 +25,9 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v6
+        with:
+          # Re-runs must use the latest data commit rather than the original run's SHA.
+          ref: main
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
