@@ -3,7 +3,7 @@
   "visitorType": "repeat",
   "status": "ok",
   "refreshIntervalMinutes": 10,
-  "generatedAt": "2026-12-07T00:16:41.363Z",
+  "generatedAt": "2026-12-07T08:08:08.262Z",
   "staff": [
     {
       "id": "any",
@@ -27,7 +27,7 @@
       "staffId": "any",
       "duration": 65,
       "status": "available",
-      "checkedAt": "2026-12-07T00:12:45.984Z",
+      "checkedAt": "2026-12-07T08:04:08.482Z",
       "slots": [
         "2026-12-10T13:00:00+09:00",
         "2026-12-10T13:10:00+09:00",
@@ -80,7 +80,7 @@
       "staffId": "any",
       "duration": 95,
       "status": "available",
-      "checkedAt": "2026-12-07T00:13:08.413Z",
+      "checkedAt": "2026-12-07T08:04:31.365Z",
       "slots": [
         "2026-12-10T13:00:00+09:00",
         "2026-12-10T13:10:00+09:00",
@@ -130,7 +130,7 @@
       "staffId": "any",
       "duration": 125,
       "status": "available",
-      "checkedAt": "2026-12-07T00:13:30.848Z",
+      "checkedAt": "2026-12-07T08:04:55.549Z",
       "slots": [
         "2026-12-10T13:00:00+09:00",
         "2026-12-10T13:10:00+09:00",
@@ -177,7 +177,7 @@
       "staffId": "mishima",
       "duration": 65,
       "status": "available",
-      "checkedAt": "2026-12-07T00:13:53.405Z",
+      "checkedAt": "2026-12-07T08:05:18.920Z",
       "slots": [
         "2026-12-11T18:10:00+09:00",
         "2026-12-11T18:20:00+09:00",
@@ -199,7 +199,7 @@
       "staffId": "mishima",
       "duration": 95,
       "status": "available",
-      "checkedAt": "2026-12-07T00:14:17.356Z",
+      "checkedAt": "2026-12-07T08:05:42.116Z",
       "slots": [
         "2026-12-11T18:10:00+09:00",
         "2026-12-11T18:20:00+09:00",
@@ -218,7 +218,7 @@
       "staffId": "mishima",
       "duration": 125,
       "status": "available",
-      "checkedAt": "2026-12-07T00:14:41.212Z",
+      "checkedAt": "2026-12-07T08:06:07.285Z",
       "slots": [
         "2026-12-11T18:10:00+09:00",
         "2026-12-11T18:20:00+09:00",
@@ -234,7 +234,7 @@
       "staffId": "miyahara",
       "duration": 65,
       "status": "available",
-      "checkedAt": "2026-12-07T00:15:04.203Z",
+      "checkedAt": "2026-12-07T08:06:30.421Z",
       "slots": [
         "2026-12-10T13:00:00+09:00",
         "2026-12-10T13:10:00+09:00",
@@ -287,7 +287,7 @@
       "staffId": "miyahara",
       "duration": 95,
       "status": "available",
-      "checkedAt": "2026-12-07T00:15:27.228Z",
+      "checkedAt": "2026-12-07T08:06:53.781Z",
       "slots": [
         "2026-12-10T13:00:00+09:00",
         "2026-12-10T13:10:00+09:00",
@@ -337,7 +337,7 @@
       "staffId": "miyahara",
       "duration": 125,
       "status": "available",
-      "checkedAt": "2026-12-07T00:15:50.132Z",
+      "checkedAt": "2026-12-07T08:07:16.463Z",
       "slots": [
         "2026-12-10T13:00:00+09:00",
         "2026-12-10T13:10:00+09:00",
@@ -384,7 +384,7 @@
       "staffId": "suzuki",
       "duration": 65,
       "status": "available",
-      "checkedAt": "2026-12-07T00:16:12.279Z",
+      "checkedAt": "2026-12-07T08:07:37.896Z",
       "slots": [
         "2026-12-12T17:40:00+09:00",
         "2026-12-12T17:50:00+09:00",
@@ -409,7 +409,7 @@
       "staffId": "suzuki",
       "duration": 95,
       "status": "available",
-      "checkedAt": "2026-12-07T00:16:36.155Z",
+      "checkedAt": "2026-12-07T08:08:02.767Z",
       "slots": [
         "2026-12-12T17:40:00+09:00",
         "2026-12-12T17:50:00+09:00",
@@ -431,7 +431,7 @@
       "staffId": "suzuki",
       "duration": 125,
       "status": "unsupported",
-      "checkedAt": "2026-12-07T00:16:41.331Z",
+      "checkedAt": "2026-12-07T08:08:08.229Z",
       "slots": []
     }
   ]
