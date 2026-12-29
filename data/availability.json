@@ -3,7 +3,7 @@
   "visitorType": "repeat",
   "status": "partial",
   "refreshIntervalMinutes": 10,
-  "generatedAt": "2026-12-29T11:09:30.371Z",
+  "generatedAt": "2026-12-29T18:49:04.559Z",
   "staff": [
     {
       "id": "any",
@@ -27,7 +27,7 @@
       "staffId": "any",
       "duration": 65,
       "status": "available",
-      "checkedAt": "2026-12-29T11:04:48.944Z",
+      "checkedAt": "2026-12-29T18:44:05.883Z",
       "slots": [
         "2026-12-30T20:20:00+09:00"
       ]
@@ -36,7 +36,7 @@
       "staffId": "any",
       "duration": 95,
       "status": "available",
-      "checkedAt": "2026-12-29T11:05:12.464Z",
+      "checkedAt": "2026-12-29T18:44:29.990Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -70,7 +70,7 @@
       "staffId": "any",
       "duration": 125,
       "status": "available",
-      "checkedAt": "2026-12-29T11:05:37.726Z",
+      "checkedAt": "2026-12-29T18:44:55.055Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -101,7 +101,7 @@
       "staffId": "mishima",
       "duration": 65,
       "status": "available",
-      "checkedAt": "2026-12-29T11:06:02.127Z",
+      "checkedAt": "2026-12-29T18:45:19.776Z",
       "slots": [
         "2026-12-30T20:20:00+09:00"
       ]
@@ -110,7 +110,7 @@
       "staffId": "mishima",
       "duration": 95,
       "status": "available",
-      "checkedAt": "2026-12-29T11:06:25.477Z",
+      "checkedAt": "2026-12-29T18:45:42.830Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -144,7 +144,7 @@
       "staffId": "mishima",
       "duration": 125,
       "status": "available",
-      "checkedAt": "2026-12-29T11:06:50.311Z",
+      "checkedAt": "2026-12-29T18:46:07.023Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -257,7 +257,7 @@
       "staffId": "suzuki",
       "duration": 125,
       "status": "unsupported",
-      "checkedAt": "2026-12-29T11:09:30.333Z",
+      "checkedAt": "2026-12-29T18:49:04.528Z",
       "slots": []
     }
   ]
