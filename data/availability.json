@@ -3,7 +3,7 @@
   "visitorType": "repeat",
   "status": "partial",
   "refreshIntervalMinutes": 10,
-  "generatedAt": "2026-12-30T12:10:54.770Z",
+  "generatedAt": "2026-12-30T19:31:17.147Z",
   "staff": [
     {
       "id": "any",
@@ -27,7 +27,7 @@
       "staffId": "any",
       "duration": 65,
       "status": "available",
-      "checkedAt": "2026-12-30T12:06:05.984Z",
+      "checkedAt": "2026-12-30T19:26:21.792Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -49,7 +49,7 @@
       "staffId": "any",
       "duration": 95,
       "status": "available",
-      "checkedAt": "2026-12-30T12:06:30.701Z",
+      "checkedAt": "2026-12-30T19:26:46.845Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -68,7 +68,7 @@
       "staffId": "any",
       "duration": 125,
       "status": "available",
-      "checkedAt": "2026-12-30T12:06:54.852Z",
+      "checkedAt": "2026-12-30T19:27:10.732Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -84,7 +84,7 @@
       "staffId": "mishima",
       "duration": 65,
       "status": "available",
-      "checkedAt": "2026-12-30T12:07:17.323Z",
+      "checkedAt": "2026-12-30T19:27:34.649Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -106,7 +106,7 @@
       "staffId": "mishima",
       "duration": 95,
       "status": "available",
-      "checkedAt": "2026-12-30T12:07:41.109Z",
+      "checkedAt": "2026-12-30T19:27:57.279Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -125,7 +125,7 @@
       "staffId": "mishima",
       "duration": 125,
       "status": "available",
-      "checkedAt": "2026-12-30T12:08:03.614Z",
+      "checkedAt": "2026-12-30T19:28:20.867Z",
       "slots": [
         "2027-01-02T15:40:00+09:00",
         "2027-01-02T15:50:00+09:00",
@@ -223,7 +223,7 @@
       "staffId": "suzuki",
       "duration": 125,
       "status": "unsupported",
-      "checkedAt": "2026-12-30T12:10:54.512Z",
+      "checkedAt": "2026-12-30T19:31:17.114Z",
       "slots": []
     }
   ]
